@@ -1,4 +1,4 @@
-NAUTILUS TRAINING MANAGER 4.0
+NAUTILUS TRAINING MANAGER 4.2
 
 UPDATE: In Version 3 unter Sicherung JSON exportieren. Alte Version behalten. ZIP separat entpacken, index.html öffnen und JSON importieren. Import ersetzt lokale Daten.
 
@@ -7,3 +7,7 @@ Geräte: Bild anklicken zum Vergrößern; Details zeigt letzte Sätze, Rekord, V
 HOSTING: Nur die Anwendungsdateien (keine persönlichen JSON-Sicherungen) in ein GitHub-Repository hochladen. Unter Settings > Pages > Deploy from a branch, main / root wählen. Die HTTPS-Adresse auf iPhone/iPad in Safari öffnen, Teilen > Zum Home-Bildschirm. Auf Mac dieselbe Adresse öffnen. Hosting ist nicht eingerichtet. Die App speichert je Browser/Installation separat; JSON-Export in iCloud Drive und Import auf dem Zielgerät sind manuell. Vor Import Zielbestand sichern. Offline nach erfolgreichem Service-Worker-Cache; Online-Bilder benötigen Internet.
 
 Katalog: 92 Hersteller-Einträge aus V3, 19 übernommene Bildlinks; keine erneute HTTP-Prüfung möglich. IPLP3 anhand Hersteller-Bildbeschriftung ergänzt. Modellvarianten am Studiogerät prüfen. Quelle: https://www.corehandf.com/pages/military und die in KATALOG.json enthaltenen Kataloglinks. Keine automatische iCloud- oder HealthKit-Anbindung.
+
+Version 4.1: Mobile Navigation unten, Mehr-Menü, Eingabefelder und Touchflächen angepasst. Vor Update Sicherung exportieren. index.html und sw.js gemeinsam im bestehenden Repository ersetzen. App schließen und erneut öffnen, ggf. nochmals neu laden. Keine Browserdaten löschen.
+
+Version 4.2 (Testversion): Navigation, dunkles Design, mobile Satzkarten, Messwerte, Ziele, Fotogalerie und Gerätefilter überarbeitet. Vor Update JSON sichern. Für GitHub nur index.html und sw.js gemeinsam ersetzen. Datenformat unverändert. JavaScript-Syntax geprüft; Safari-Gerätetest und Import/Export-Praxistest stehen aus.
