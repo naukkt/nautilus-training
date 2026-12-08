@@ -1,16 +1,13 @@
-NAUTILUS TRAINING MANAGER 4.2
+NAUTILUS 4.5 – TESTPAKET (iPhone und Mac)
+Nicht über die produktive 4.4 installieren. Nur getrennt mit Testdaten ausprobieren.
+Die Web-App benötigt HTTPS für Verschlüsselung und Offline-Service-Worker (lokaler Test über localhost möglich). Auf GitHub Pages gehören ausschließlich diese Programmdateien, niemals persönliche Sicherungen.
+AES-256-GCM mit PBKDF2-SHA256 (600000 Iterationen), zufälligem Salt und IV. Passwort nicht wiederherstellbar. Import führt IDs zusammen; Konflikte behalten lokale Daten; Löschungen werden nicht übertragen. Sicherheitsdatei vor Import speichern. Externe Bilder gesperrt. Lokale Daten nicht zusätzlich verschlüsselt.
+Geprüft: JavaScript-Syntax, Verschlüsselung/Entschlüsselung, falsches Passwort, manipulierte Sicherung, Zusammenführen und Duplikate (isolierte Funktionen). Browserstart in Testumgebung fehlgeschlagen; Safari, Offline-Verhalten, vollständige Migration und GitHub-Historie nicht geprüft. Keine Produktionsfreigabe.
 
-UPDATE: In Version 3 unter Sicherung JSON exportieren. Alte Version behalten. ZIP separat entpacken, index.html öffnen und JSON importieren. Import ersetzt lokale Daten.
+Design & Bedienkomfort: Lokaler Test mit python3 -m http.server 8765 --bind 127.0.0.1 und Safari http://127.0.0.1:8765. Bestehende Installation nicht überschreiben. Browser-Funktionstest noch offen.
 
-Geräte: Bild anklicken zum Vergrößern; Details zeigt letzte Sätze, Rekord, Verlauf und Einstellungen. Eigene Fotos weiterhin über Bearbeiten.
+Überarbeitung: Körpermesskarten, Ziel-Etappen, Foto löschen, dunkle Sicherungsdialoge. Abgleich bleibt manuell; Konflikte bleiben lokal, Löschungen werden nicht übertragen. Vor Veröffentlichung Safari auf Mac und iPhone testen.
 
-HOSTING: Nur die Anwendungsdateien (keine persönlichen JSON-Sicherungen) in ein GitHub-Repository hochladen. Unter Settings > Pages > Deploy from a branch, main / root wählen. Die HTTPS-Adresse auf iPhone/iPad in Safari öffnen, Teilen > Zum Home-Bildschirm. Auf Mac dieselbe Adresse öffnen. Hosting ist nicht eingerichtet. Die App speichert je Browser/Installation separat; JSON-Export in iCloud Drive und Import auf dem Zielgerät sind manuell. Vor Import Zielbestand sichern. Offline nach erfolgreichem Service-Worker-Cache; Online-Bilder benötigen Internet.
+Abschlussrevision: Gold für Bestgewichte, Blau für Vergleichswerte und Datumsangaben, dunkle Löschdialoge, Planfortschritt (mindestens ein gespeicherter Satz pro Gerät im Plan am gewählten Datum), Balkendiagramm in Analyse, exakte Übungsfilter und Sicherungsübersicht. Trainingskalender auf Dashboard aufklappbar. Gerätebilder weiterhin nur lokal; keine Herstellerbilder ergänzt. Browserprüfung in dieser Umgebung durch Administrator-Richtlinie blockiert. JavaScript-Syntax geprüft. Vor produktiver Nutzung Safari-Test und Sicherung erforderlich. Keine automatische Synchronisierung; alte Sicherungen können gelöschte Einträge wieder hinzufügen.
 
-Katalog: 92 Hersteller-Einträge aus V3, 19 übernommene Bildlinks; keine erneute HTTP-Prüfung möglich. IPLP3 anhand Hersteller-Bildbeschriftung ergänzt. Modellvarianten am Studiogerät prüfen. Quelle: https://www.corehandf.com/pages/military und die in KATALOG.json enthaltenen Kataloglinks. Keine automatische iCloud- oder HealthKit-Anbindung.
-
-Version 4.1: Mobile Navigation unten, Mehr-Menü, Eingabefelder und Touchflächen angepasst. Vor Update Sicherung exportieren. index.html und sw.js gemeinsam im bestehenden Repository ersetzen. App schließen und erneut öffnen, ggf. nochmals neu laden. Keine Browserdaten löschen.
-
-Version 4.2 (Testversion): Navigation, dunkles Design, mobile Satzkarten, Messwerte, Ziele, Fotogalerie und Gerätefilter überarbeitet. Vor Update JSON sichern. Für GitHub nur index.html und sw.js gemeinsam ersetzen. Datenformat unverändert. JavaScript-Syntax geprüft; Safari-Gerätetest und Import/Export-Praxistest stehen aus.
-
-Version 4.3 – Testversion
-Vor dem Update JSON-Backup auf beiden Geräten erstellen. GitHub: index.html und sw.js am bisherigen Ort ersetzen. Bestehender Speicherschlüssel bleibt unverändert. Neue Gerätebilder nicht verifiziert; bestehende Links bleiben erhalten. Browser- und Gerätetests stehen aus.
+Abschlusskorrektur: automatische Auswahl bei eindeutigem Gerät, gemeinsame Trainingsentwicklung, Löschmarkierungen und Änderungsabgleich, Sicherungshistorie. Alte Löschungen ohne Markierung können nicht rekonstruiert werden. Vor Produktivbetrieb mit Testdaten prüfen. Keine automatische iCloud-Synchronisierung.
