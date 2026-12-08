@@ -11,3 +11,6 @@ Katalog: 92 Hersteller-Einträge aus V3, 19 übernommene Bildlinks; keine erneut
 Version 4.1: Mobile Navigation unten, Mehr-Menü, Eingabefelder und Touchflächen angepasst. Vor Update Sicherung exportieren. index.html und sw.js gemeinsam im bestehenden Repository ersetzen. App schließen und erneut öffnen, ggf. nochmals neu laden. Keine Browserdaten löschen.
 
 Version 4.2 (Testversion): Navigation, dunkles Design, mobile Satzkarten, Messwerte, Ziele, Fotogalerie und Gerätefilter überarbeitet. Vor Update JSON sichern. Für GitHub nur index.html und sw.js gemeinsam ersetzen. Datenformat unverändert. JavaScript-Syntax geprüft; Safari-Gerätetest und Import/Export-Praxistest stehen aus.
+
+Version 4.3 – Testversion
+Vor dem Update JSON-Backup auf beiden Geräten erstellen. GitHub: index.html und sw.js am bisherigen Ort ersetzen. Bestehender Speicherschlüssel bleibt unverändert. Neue Gerätebilder nicht verifiziert; bestehende Links bleiben erhalten. Browser- und Gerätetests stehen aus.
