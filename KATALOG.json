@@ -5,7 +5,7 @@
     "name": "Beinpresse",
     "mus": "Beine",
     "series": "Inspiration",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Inspiration-Leg-Press-IPLP3-60-Black-33-Product-Image-Web-e1654543826445.png?width=533",
+    "image": "",
     "model": "IPLP3",
     "settings": "",
     "fav": false,
@@ -13,7 +13,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-1",
@@ -21,7 +21,7 @@
     "name": "Beinstrecker",
     "mus": "Beine",
     "series": "Inspiration",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Inspiration-Leg-Extension-IPLE5-60-0003.png?width=533",
+    "image": "",
     "model": "IPLE5",
     "settings": "",
     "fav": false,
@@ -29,7 +29,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-2",
@@ -37,7 +37,7 @@
     "name": "Beinbeuger",
     "mus": "Beine",
     "series": "Inspiration",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Inspiration-Leg-Curl-IPLC5-60-Black-1-Product-Image-1.png?width=533",
+    "image": "",
     "model": "IPLC5",
     "settings": "",
     "fav": false,
@@ -45,7 +45,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-3",
@@ -61,7 +61,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-4",
@@ -77,7 +77,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-5",
@@ -85,7 +85,7 @@
     "name": "Brustpresse",
     "mus": "Brust",
     "series": "Inspiration",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Inspiration-Chest-Press-IPVP5-60-web-scaled.jpg?v=1731874286&width=533",
+    "image": "",
     "model": "IPVP5",
     "settings": "",
     "fav": false,
@@ -93,7 +93,7 @@
     "secondary": "Trizeps, vordere Schulter",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-6",
@@ -101,7 +101,7 @@
     "name": "Latzug",
     "mus": "Rücken",
     "series": "Inspiration",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Inspiration-Lat-Pull-Down-IPPD3-60-Black-33-Product-Image-Web-e1654274035359.png?width=533",
+    "image": "",
     "model": "IPPD5",
     "settings": "",
     "fav": false,
@@ -109,7 +109,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-7",
@@ -117,7 +117,7 @@
     "name": "Vertikales Rudern",
     "mus": "Rücken",
     "series": "Inspiration",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Inspiration-Vertical-Row-IPVR3-60-Black-33-Product-Image-Web-e1654554407893.png?width=533",
+    "image": "",
     "model": "",
     "settings": "",
     "fav": false,
@@ -125,7 +125,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-8",
@@ -133,7 +133,7 @@
     "name": "Butterfly / Reverse Butterfly",
     "mus": "Schultern",
     "series": "Inspiration",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Inspiration-Pec-FlyRear-Deltoid-IPPF3-60-Black-33-Product-Image-Web-e1654544855865.png?width=533",
+    "image": "",
     "model": "",
     "settings": "",
     "fav": false,
@@ -141,7 +141,7 @@
     "secondary": "Je nach Übung",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-9",
@@ -157,7 +157,7 @@
     "secondary": "Je nach Übung",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-10",
@@ -173,7 +173,7 @@
     "secondary": "Je nach Übung",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-11",
@@ -189,7 +189,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-12",
@@ -205,7 +205,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-13",
@@ -221,7 +221,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-14",
@@ -237,7 +237,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-15",
@@ -253,7 +253,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-16",
@@ -269,7 +269,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-17",
@@ -285,7 +285,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-18",
@@ -301,7 +301,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-inspiration-19",
@@ -317,7 +317,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/inspiration-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-0",
@@ -333,7 +333,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-1",
@@ -349,7 +349,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-2",
@@ -365,7 +365,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-3",
@@ -381,7 +381,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-4",
@@ -397,7 +397,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-5",
@@ -413,7 +413,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-6",
@@ -429,7 +429,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-7",
@@ -445,7 +445,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-8",
@@ -461,7 +461,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-9",
@@ -477,7 +477,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-10",
@@ -493,7 +493,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-11",
@@ -501,7 +501,7 @@
     "name": "Brustpresse",
     "mus": "Brust",
     "series": "Instinct",
-    "image": "https://www.corehandf.com/cdn/shop/files/ChestPressNL-S2100InstinctProductRender45Right-web.png?v=1793829130&width=533",
+    "image": "",
     "model": "NL-S2100",
     "settings": "",
     "fav": false,
@@ -509,7 +509,7 @@
     "secondary": "Trizeps, vordere Schulter",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-12",
@@ -525,7 +525,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-13",
@@ -541,7 +541,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-14",
@@ -557,7 +557,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-15",
@@ -573,7 +573,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-16",
@@ -589,7 +589,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-17",
@@ -605,7 +605,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-18",
@@ -621,7 +621,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-19",
@@ -637,7 +637,7 @@
     "secondary": "Je nach Übung",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-20",
@@ -653,7 +653,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-21",
@@ -669,7 +669,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-22",
@@ -685,7 +685,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-23",
@@ -701,7 +701,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-24",
@@ -717,7 +717,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-25",
@@ -733,7 +733,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-26",
@@ -749,7 +749,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-27",
@@ -765,7 +765,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-28",
@@ -781,7 +781,7 @@
     "secondary": "Trizeps, vordere Schulter",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-29",
@@ -797,7 +797,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-30",
@@ -813,7 +813,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-instinct-31",
@@ -829,7 +829,7 @@
     "secondary": "Je nach Übung",
     "notes": "",
     "source": "https://www.corehandf.com/collections/instinct-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-0",
@@ -845,7 +845,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-1",
@@ -861,7 +861,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-2",
@@ -877,7 +877,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-3",
@@ -893,7 +893,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-4",
@@ -909,7 +909,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-5",
@@ -925,7 +925,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-6",
@@ -941,7 +941,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-7",
@@ -957,7 +957,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-8",
@@ -965,7 +965,7 @@
     "name": "Brustpresse",
     "mus": "Brust",
     "series": "Impact",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Impact-Chest-Press-NA-S4301-2-Product-Image-Web-e1655754946259.png?v=1731874860&width=533",
+    "image": "",
     "model": "NA-S4301",
     "settings": "",
     "fav": false,
@@ -973,7 +973,7 @@
     "secondary": "Trizeps, vordere Schulter",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-9",
@@ -989,7 +989,7 @@
     "secondary": "Trizeps, vordere Schulter",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-10",
@@ -1005,7 +1005,7 @@
     "secondary": "Je nach Übung",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-11",
@@ -1021,7 +1021,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-12",
@@ -1037,7 +1037,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-13",
@@ -1053,7 +1053,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-14",
@@ -1069,7 +1069,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-15",
@@ -1085,7 +1085,7 @@
     "secondary": "Je nach Übung",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-16",
@@ -1101,7 +1101,7 @@
     "secondary": "Je nach Übung",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-17",
@@ -1117,7 +1117,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-18",
@@ -1133,7 +1133,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-19",
@@ -1149,7 +1149,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-20",
@@ -1165,7 +1165,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-21",
@@ -1181,7 +1181,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-impact-22",
@@ -1197,7 +1197,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/impact-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-0",
@@ -1205,7 +1205,7 @@
     "name": "Brustpresse",
     "mus": "Brust",
     "series": "Leverage",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Leverage-Chest-Press-60-9NP-L2002-Web-Image.png?v=1768932911&width=533",
+    "image": "",
     "model": "9NP-L2002",
     "settings": "",
     "fav": false,
@@ -1213,7 +1213,7 @@
     "secondary": "Trizeps, vordere Schulter",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-1",
@@ -1221,7 +1221,7 @@
     "name": "Schrägbankpresse",
     "mus": "Brust",
     "series": "Leverage",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Leverage-Incline-Press-60-9NP-L2003-Web-Image.png?width=533",
+    "image": "",
     "model": "9NP-L2003",
     "settings": "",
     "fav": false,
@@ -1229,7 +1229,7 @@
     "secondary": "Trizeps, vordere Schulter",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-2",
@@ -1237,7 +1237,7 @@
     "name": "Negativ-Brustpresse",
     "mus": "Brust",
     "series": "Leverage",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Leverage-Decline-Press-60-9NP-L2004-Web-Image.png?width=533",
+    "image": "",
     "model": "9NP-L2004",
     "settings": "",
     "fav": false,
@@ -1245,7 +1245,7 @@
     "secondary": "Trizeps, vordere Schulter",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-3",
@@ -1253,7 +1253,7 @@
     "name": "Latzug",
     "mus": "Rücken",
     "series": "Leverage",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Leverage-Lat-Pull-Down-60-9NP-L3003-Web-Image.png?width=533",
+    "image": "",
     "model": "9NP-L3003",
     "settings": "",
     "fav": false,
@@ -1261,7 +1261,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-4",
@@ -1269,7 +1269,7 @@
     "name": "Hohes Rudern",
     "mus": "Rücken",
     "series": "Leverage",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Leverage-High-Row-60-9NP-L3005-Web-Image.png?width=533",
+    "image": "",
     "model": "9NP-L3005",
     "settings": "",
     "fav": false,
@@ -1277,7 +1277,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-5",
@@ -1285,7 +1285,7 @@
     "name": "Tiefes Rudern",
     "mus": "Rücken",
     "series": "Leverage",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Leverage-Low-Row-60-9NP-L3004-Web-Image.png?width=533",
+    "image": "",
     "model": "9NP-L3004",
     "settings": "",
     "fav": false,
@@ -1293,7 +1293,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-6",
@@ -1301,7 +1301,7 @@
     "name": "Schulterpresse",
     "mus": "Schultern",
     "series": "Leverage",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Leverage-Shoulder-Press-60-9NP-L4002-Web-Image.png?width=533",
+    "image": "",
     "model": "9NP-L4002",
     "settings": "",
     "fav": false,
@@ -1309,7 +1309,7 @@
     "secondary": "Je nach Übung",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-7",
@@ -1317,7 +1317,7 @@
     "name": "Bizepsmaschine",
     "mus": "Arme",
     "series": "Leverage",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Leverage-Bicep-Curl-60-9NP-L5002.png-Web-Image.png?width=533",
+    "image": "",
     "model": "9NP-L5002",
     "settings": "",
     "fav": false,
@@ -1325,7 +1325,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-8",
@@ -1333,7 +1333,7 @@
     "name": "Bauchmaschine",
     "mus": "Bauch",
     "series": "Leverage",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Leverage-Abdominal-Crunch-60-9NP-L5003.png-Web-Image.png?width=533",
+    "image": "",
     "model": "9NP-L5003",
     "settings": "",
     "fav": false,
@@ -1341,7 +1341,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-9",
@@ -1349,7 +1349,7 @@
     "name": "Kreuzheben / Schulterheben",
     "mus": "Rücken",
     "series": "Leverage",
-    "image": "https://www.corehandf.com/cdn/shop/files/Nautilus-Leverage-Deadlift-Shrug-60-9NP-L3006.png-Web-Image.png?width=533",
+    "image": "",
     "model": "9NP-L3006",
     "settings": "",
     "fav": false,
@@ -1357,7 +1357,7 @@
     "secondary": "Bizeps (je nach Übung)",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Übernommener Bildlink, nicht erneut geprüft"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-10",
@@ -1373,7 +1373,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-11",
@@ -1389,7 +1389,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-12",
@@ -1405,7 +1405,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-13",
@@ -1421,7 +1421,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-14",
@@ -1437,7 +1437,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-15",
@@ -1453,7 +1453,7 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   },
   {
     "id": "v2-leverage-16",
@@ -1469,6 +1469,6 @@
     "secondary": "",
     "notes": "",
     "source": "https://www.corehandf.com/collections/leverage-line?page=2",
-    "imageStatus": "Kein Bild zugeordnet"
+    "imageStatus": "Kein öffentliches Gerätebild"
   }
 ]
